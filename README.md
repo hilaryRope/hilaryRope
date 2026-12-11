@@ -15,7 +15,6 @@ Core Tech Stack:
 - Golang, Grpc, Protobuf - Golang is my preferred language! I am a beginner with Rust!
 - JVM languages: Java, Kotlin, Scala (AKKA and Actor Model), Spring, SpringBoot
 - Restful APIs, Microservices, Event-Driven Systems, Domain-Driven Design
-- Ruby on Rails
   
 AI & Generative AI
 
