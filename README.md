@@ -18,7 +18,6 @@ Core Tech Stack:
   
 AI & Generative AI
 
-- Fine-tuning and prompt engineering
 - Embeddings and Retrieval-Augmented Generation (RAG)
 - Agentic AI and multi-agent systems
 - LLM and AI API integrations in production systems
@@ -37,6 +36,7 @@ I am a proactive engineer who values end-to-end ownership. Before writing code, 
 - Requirements definition
 - System and architecture design
 - Planning and technical decision-making
+- Use of AI when it is needed. In particular for compare/contrast exercises for design and architecture decisions, by leaving the final choice YOUR OWN
 
 My focus is on building solutions that are scalable, maintainable, and aligned with real business needs.
 
