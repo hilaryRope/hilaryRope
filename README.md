@@ -13,7 +13,7 @@ I have worked extensively in international environments across the UK, Germany, 
 
 Core Tech Stack:
 - Golang, Grpc, Protobuf - Golang is my preferred language! I am a beginner with Rust!
-- JVM languages: Java, Kotlin, Scala (AKKA and Actor Model), Spring, SpringBoot
+- JVM languages: Java, Kotlin, Spring, SpringBoot
 - Restful APIs, Microservices, Event-Driven Systems, Domain-Driven Design
   
 AI & Generative AI
@@ -57,4 +57,4 @@ Outside of engineering, you will likely find me:
 - [Academia.edu](https://ilariacorda.academia.edu/)
 
 ⚠️ Note
-This is my personal GitHub profile. Professional work may be hosted under separate organizational or corporate accounts.
+This is my personal GitHub profile. Professional work may be hosted under separate organizational or corporate accounts. All code and experiments are my own. 
