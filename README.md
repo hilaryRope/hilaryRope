@@ -54,7 +54,7 @@ Outside of engineering, you will likely find me:
 
 - [Linkedin](https://www.linkedin.com/in/ilariacorda/)
 - [Personal Blog](https://semanticreatures.com/)
-- [Academia.edu](https://ilariacorda.academia.edu/)
+- [Academia.edu](https://independent.academia.edu/IlariaCorda)
 
 ⚠️ Note
 This is my personal GitHub profile. Professional work may be hosted under separate organizational or corporate accounts. All code and experiments are my own. 
