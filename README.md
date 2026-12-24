@@ -3,11 +3,15 @@
 ![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-brightgreen?style=for-the-badge)
 
 
-I am a Senior Backend Engineer with over 10 years of experience spanning both Academia and industry. My background ranges from Philosophy and Ontology Engineering to large-scale backend systems and production-grade Generative AI solutions.
+Senior Backend Engineer | Go | Generative AI
 
-I have designed and delivered robust systems across multiple domains, including Academia, Consultancy, Telecoms, E-commerce, Big Data, Transport, Financial Services & Fintech, Automotive, and IoT. My work consistently bridges strong theoretical foundations with pragmatic engineering, enabling effective translation from research and architecture into real-world impact.
+I am a Senior Backend Engineer with over 14 years of experience designing and building backend systems, distributed applications and, more recently, Generative AI solutions.
 
-I have worked extensively in international environments across the UK, Germany, and Italy, collaborating with cross-functional and geographically distributed teams.
+Go has been my primary programming language in recent years, with a strong focus on distributed systems, API design, event-driven architectures and the integration of Generative AI into production systems.
+
+I hold a PhD in Ontology Engineering, bringing a research background and strong analytical foundations to pragmatic software engineering.
+
+Throughout my career, I have worked across multiple industries and international environments, collaborating with geographically distributed teams across the UK, Germany, Italy and beyond.
 
 ## Tech Stack 👩‍💻
 
